@@ -1,0 +1,23 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+
+# Logs and runtime files
+*.log
+
+# Environment and secret files
+.env
+*.pem
+*.key
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+.env/
+
+# Temporary or build files
+*.tmp
+*.bak
