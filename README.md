@@ -78,6 +78,3 @@ curl -X POST http://<EC2-IP>:5000/transaction -H "Content-Type: application/json
 - IAM Roles & Policies
 
 ---
-
-## 🧑‍💻 Author
-**Chirag**
